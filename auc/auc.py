@@ -18,4 +18,4 @@ def auc(fpr: list, tpr: list) -> float:
     widths = (fpr[1:] - fpr[:-1])
     # Step 3 : Compute area 
     area = np.sum(widths * heights)
-    return area 
+    return float(area) 
