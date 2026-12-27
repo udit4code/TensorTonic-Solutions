@@ -161,17 +161,21 @@ $$
 **With smoothing parameter m = 10:**
 
 Category A:
+
 $$
 \alpha = \frac{100}{100 + 10} = 0.909
 $$
+
 $$
 \text{encoded} = 0.909 \times 0.8 + 0.091 \times 0.5 = 0.773
 $$
 
 Category B:
+
 $$
 \alpha = \frac{2}{2 + 10} = 0.167
 $$
+
 $$
 \text{encoded} = 0.167 \times 1.0 + 0.833 \times 0.5 = 0.583
 $$
@@ -313,6 +317,7 @@ $$
 **Option 2: Use prior (if smoothing is used)**
 
 The smoothed encoding for a category with count 0:
+
 $$
 \text{encoded} = 0 \times \text{mean}_c + 1 \times \text{mean}_{global} = \text{mean}_{global}
 $$
